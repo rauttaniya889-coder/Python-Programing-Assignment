@@ -1,0 +1,20 @@
+import random
+
+number = random.randint(1, 10)
+tries = 0
+
+guess = 0
+
+while guess != number:
+    guess = int(input("Guess the number (1-10): "))
+    tries += 1
+
+    if guess > number:
+        print("Too High!")
+
+    elif guess < number:
+        print("Too Low!")
+
+    else:
+        print("Correct Guess!")
+        print("Total Tries:", tries)
