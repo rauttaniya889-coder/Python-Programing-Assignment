@@ -1,0 +1,17 @@
+names = ["A", "B", "C", "D", "E",
+         "F", "G", "H", "I", "J"]
+
+marks = [85, 90, 76, 95, 60,
+         88, 72, 80, 55, 92]
+
+topper = marks.index(max(marks))
+lowest = marks.index(min(marks))
+
+average = sum(marks) / len(marks)
+
+above_average = sum(1 for m in marks if m > average)
+
+print("Topper:", names[topper], max(marks))
+print("Lowest Scorer:", names[lowest], min(marks))
+print("Class Average:", average)
+print("Above Average Students:", above_average)
